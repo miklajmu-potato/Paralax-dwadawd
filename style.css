@@ -1,0 +1,56 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  section.module h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: rgba(204,204,204,1);
+  }
+  
+  section.module p {
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 28px;	
+  }
+  
+  section.module p:last-child {
+    margin-bottom: 0;
+  }
+  
+  section.module.content {
+    padding: 60px 0;
+    text-align: left;
+  }
+  
+  section.module.parallax {
+    height: 800px;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+  }
+  
+  section.module.parallax h1 {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 48px;
+    line-height: 800px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  section.module.parallax-1 {
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/b2881c36-44b2-4a65-a650-85094127182d/di5jge7-2a648bb5-f770-4892-8878-be01d19c4da9.gif);
+  }
+  
+  section.module.parallax-2 {
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/b2881c36-44b2-4a65-a650-85094127182d/di5jge7-2a648bb5-f770-4892-8878-be01d19c4da9.gif);
+  }
+  
+  section.module.parallax-3 {
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/b2881c36-44b2-4a65-a650-85094127182d/di5jge7-2a648bb5-f770-4892-8878-be01d19c4da9.gif);
+  }
